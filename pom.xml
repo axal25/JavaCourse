@@ -17,7 +17,7 @@
         <java.version>${version.java}</java.version>
         <maven.compiler.source>${version.java}</maven.compiler.source>
         <maven.compiler.target>${version.java}</maven.compiler.target>
-        <version.jackson.core>2.14.0</version.jackson.core>
+        <version.jackson.core>2.22.0</version.jackson.core>
         <version.junit.jupiter>5.5.2</version.junit.jupiter>
         <version.junit.platform>1.5.2</version.junit.platform>
         <version.org.hamcrest>2.2</version.org.hamcrest>
